@@ -9,4 +9,7 @@
 
 ### To configure your new script options, locate the file `config.lua`
 #### If your script includes the folder `options`, you will find the setup options there.
+![](https://i.ibb.co/fqmW85J/Capturar.png)
+
 If your `folder` is called `TopPlates` then you type `ensure TopPlates` in your `server.cfg`
+
