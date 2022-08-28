@@ -9,3 +9,4 @@
 
 ### To configure your new script options, locate the file `config.lua`
 #### If your script includes the folder `options`, you will find the setup options there.
+If your `folder` is called `TopPlates` then you type `ensure TopPlates` in your `server.cfg`
