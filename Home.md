@@ -9,4 +9,4 @@ Welcome to the TOP+ STORE-SCRIPTS wiki!
 
 ## Installation of Scripts
 
-
+[Script installation & configuration](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/Script-installation)
