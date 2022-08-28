@@ -6,6 +6,8 @@ Welcome to the TOP+ STORE-SCRIPTS wiki!
 
 [GPS-Tracker (GPS-System)](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/GPS-Tracker-(GPS-System))
 
+[RF Scanner](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/RF-Scanner)
+
 
 ## Installation of Scripts
 
