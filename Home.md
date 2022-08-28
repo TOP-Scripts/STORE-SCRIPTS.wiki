@@ -8,6 +8,8 @@ Welcome to the TOP+ STORE-SCRIPTS wiki!
 
 [RF Scanner](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/RF-Scanner)
 
+[Top Plates](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/Plates)
+
 
 ## Installation of Scripts
 
