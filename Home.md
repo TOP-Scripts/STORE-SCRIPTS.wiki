@@ -28,6 +28,10 @@ Welcome to the TOP+ STORE-SCRIPTS wiki!
 ![tebex_plates](https://dunb17ur4ymx4.cloudfront.net/packages/images/6ecdd074ddeab29d01c330585ad4fcd68bf59911.PNG)
 
 ***
+## [Plates Spot](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/Plates-Spot)
+ ![tebex_plates](https://dunb17ur4ymx4.cloudfront.net/packages/images/efc9b812521917c03d774b127b7bfcaf22d23ede.png)
+
+***
 
 
 ## Installation of Scripts
