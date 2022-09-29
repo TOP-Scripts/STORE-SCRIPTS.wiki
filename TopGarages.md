@@ -39,6 +39,7 @@ start TopGarages
 ![tow](https://i.ibb.co/HGqv718/tows.png)
 
 #Check the options folder for customization
+![config](https://i.ibb.co/2NBT8mm/config.png)
 
  This Script should work in conjunction with any other garage system (untested in all)
 
