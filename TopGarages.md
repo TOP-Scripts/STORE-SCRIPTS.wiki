@@ -36,6 +36,7 @@ start TopGarages
 #After Server restart, the player's vehicles will not spawn, vehicles only spawn when the player enters the Server, but if players leaves, is vehicles will stay, until the next server restart
 
 #You can add Blips for the player to tow the vehicle back
+![tow](https://i.ibb.co/HGqv718/tows.png)
 
 #Check the options folder for customization
 
