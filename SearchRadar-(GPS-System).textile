@@ -37,7 +37,7 @@ AddTextComponentString('Van with Cash')
 EndTextCommandSetBlipName(TruckBlip)
 
 
-just gange a few things
+just change a few things
 
 
 --SetNewWaypoint(VehicleCoords.x, VehicleCoords.y)
