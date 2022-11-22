@@ -2,7 +2,7 @@ This package adds the ability for players, to take, create and install Plates in
 
 This package works with:
 
-[[QB]TopPlatesSpot](https://#)
+[QB]TopPlatesSpot]
 
 [[QB]TopSearchRadar](https://github.com/TOP-Scripts/STORE-SCRIPTS/wiki/SearchRadar-(GPS-System)) (GPS System)
 
