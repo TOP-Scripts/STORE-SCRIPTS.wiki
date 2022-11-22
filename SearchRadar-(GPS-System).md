@@ -22,6 +22,7 @@ rmeter will hide after a few seconds, once the target has been found.
 
 So for example you want to change your qb-truckrobbery to instead of setting a waypoint for the truck, you want the radar.
 Well, in client/main.lua line 246 you will see
+
 `SetNewWaypoint(VehicleCoords.x, VehicleCoords.y)`
     `ClearAreaOfVehicles(VehicleCoords.x, VehicleCoords.y, VehicleCoords.z, 15.0, false, false, false, false, false)`
     `transport = CreateVehicle(GetHashKey('stockade'), VehicleCoords.x, VehicleCoords.y, VehicleCoords.z, 52.0, true,`
@@ -34,7 +35,9 @@ Well, in client/main.lua line 246 you will see
     `BeginTextCommandSetBlipName("STRING")`
     `AddTextComponentString('Van with Cash')`
     `EndTextCommandSetBlipName(TruckBlip)`
+
 just gange a few things
+
 --`SetNewWaypoint(VehicleCoords.x, VehicleCoords.y)`
 TriggerEvent("TopSearchRadar:client:toggleMeter", vector3(VehicleCoords.x, VehicleCoords.y,VehicleCoords.z))
     `ClearAreaOfVehicles(VehicleCoords.x, VehicleCoords.y, VehicleCoords.z, 15.0, false, false, false, false, false)`
