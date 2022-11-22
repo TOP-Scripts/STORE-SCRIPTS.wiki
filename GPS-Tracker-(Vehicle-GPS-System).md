@@ -1,4 +1,6 @@
-GPS Tracker: Place the item on a vehicle to know where it is, for a period of time.
+GPS Tracker: 
+This is a simple bit of code included in the system.
+You place the item on a vehicle to know where it is, for a period of time.
 
 ![tebex_radar](https://dunb17ur4ymx4.cloudfront.net/wysiwyg/1025755/ea9a4ab8713f1b7a8e9bf4bf98a646e819d63321.PNG)
 
