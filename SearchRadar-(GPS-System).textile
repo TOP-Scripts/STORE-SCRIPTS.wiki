@@ -20,7 +20,7 @@ The command "rmeter", will show\hide rmeter with the predefined coords, set in t
 rmeter will hide after a few seconds, once the target has been found.
 
 
-So for example you want to change your qb-truckrobbery to instead of setting a waypoint for the truck, you want the radar.
+So for example you want to change your qb-truckrobbery to instead of setting a waypoint for the truck, you want the search radar.
 Well, in client/main.lua line 246 you will see
 
 
