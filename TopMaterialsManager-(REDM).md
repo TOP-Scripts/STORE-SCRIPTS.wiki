@@ -1,9 +1,17 @@
 # Overview
 The product is a material management system developed in Lua Script, designed to be integrated into REDM Servers requiring automatic resource/prices management.
+
+![sell](https://i.ibb.co/zsy4f4g/materials-1.png)
+
 It offers functionalities to **define, buy, sell, and manage** the inventory of various materials. 
+
+![buy](https://i.ibb.co/pLMLDKH/materials-2.png)
+
 The system includes flexible configurations for prices, quantities, and material categories, and integrates with a database for data persistence.
 
 ## Key Features
+
+![config](https://i.ibb.co/N7WJfcM/materials-4.png)
 
 ## Image Path:
 **Config.Img**: Defines the path where the system will look for images. Example: *"rsg-inventory/html/images/"*.
@@ -32,6 +40,8 @@ Price Adjustment by Usage: More commonly used items will be more expensive, whil
 
 ## Demand Board: 
 The system checks the demand board to determine market demand and values, adjusting prices accordingly.
+
+![demand](https://i.ibb.co/5WGnzDw/materials-3.png)
 
 
 ## Managed Materials:
