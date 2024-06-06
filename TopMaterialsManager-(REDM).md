@@ -1,3 +1,6 @@
+
+[[Watch the video]](https://www.youtube.com/watch?v=siFce0TLTMI)
+
 # Overview
 The product is a material management system developed in Lua Script, designed to be integrated into REDM Servers requiring automatic resource/prices management.
 
