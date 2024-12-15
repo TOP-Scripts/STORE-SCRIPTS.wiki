@@ -60,4 +60,6 @@ Looking for a robust and flexible solution for managing resources and materials 
 - Seek a solution that can grow with their game, adapting to new features and material types.
 
 ---
+[VIDEO](https://www.youtube.com/watch?v=5sKSVGGT-EY)
+[SHOP](https://top-scripts.tebex.io/package/6585488)
 
